@@ -1,4 +1,4 @@
-make a class extending MCommand
+make a class extending MCommand, note: this registers automatically without the need to put it in plugin.yml
 ```java
 package net.moruto.testplugin;
 
