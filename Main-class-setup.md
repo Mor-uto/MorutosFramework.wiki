@@ -2,10 +2,6 @@ in your main class make the class extend MorutosPlugin and implement the methods
 
 code example...
 ```java
-package net.moruto.testplugin;
-
-import net.moruto.morutosframework.plugin.MorutosPlugin;
-
 public final class TestPlugin extends MorutosPlugin {
     @Override
     public void enable() {
@@ -23,3 +19,10 @@ public final class TestPlugin extends MorutosPlugin {
     }
 }
 ```
+## Super methods
+- `registerCommand(MCommand)` - used to register a command
+- `registerListener(MListener)` - used to reigster a listener
+- `getInstance()` - static method to obtain the plugin instance
+- `getListenersManager()` - get the listeners manager
+- `getMenusManager()` - get the menus manager
+- `getCommandsManager()` - get the commands manager
