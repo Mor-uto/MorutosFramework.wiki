@@ -1,4 +1,5 @@
 in your main class make the class extend MorutosPlugin and implement the methods
+
 code example...
 ```java
 package net.moruto.testplugin;
