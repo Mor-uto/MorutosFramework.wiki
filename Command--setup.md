@@ -18,3 +18,12 @@ public class testCommand extends MCommand {
 
 ```
 to register use `registerCommand(MCommand);` in the main class
+
+### Additionally
+theres a few extra methods to use
+```
+setDescription(String);
+setPermission(Permission);
+setUsage(String);
+```
+etc...
