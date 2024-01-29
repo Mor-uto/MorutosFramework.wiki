@@ -19,6 +19,7 @@ Methods:
 ## Reflection utils
 Methods:
 
-- note: these methods are pretty simple they are just to make using reflection shorter
+- note: these are just to make using reflection much shorter, they also work with private stuff
 - `getPrivateMethod(Class<?> clazz, String methodName, Class<?>... parameters)`
 - `getPrivateField(Class<?> clazz, String fieldName)`
+- `getAnnotation(Class<?> clazz, Class<? extends Annotation> annotationClass)`
