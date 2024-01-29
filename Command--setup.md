@@ -12,8 +12,9 @@ public class testCommand extends MCommand {
 
     @Override
     public void execute(CommandSender commandSender, String[] strings) {
-
+        //code here :)
     }
 }
 
 ```
+to register use `registerCommand(MCommand);` in the main class
