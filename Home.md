@@ -8,4 +8,4 @@ use these links in order to learn about each part
 
 [command setup](https://github.com/Mor-uto/MorutosFramework/wiki/Command--setup)
 
-[utilities]()
+[utilities](https://github.com/Mor-uto/MorutosFramework/wiki/Utilities)
