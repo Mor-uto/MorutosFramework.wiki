@@ -1,9 +1,9 @@
-to create a listener make a class that implements MListener, a registrationMethod is required you have LOAD & REQUEST. load auto registers it and request doesnt register it till its manually registered
+to create a listener make a class that implements MListener, a RegistartionType is required you have LOAD & REQUEST. load auto registers it and request doesnt register it till its manually registered
 ```java
 public class testListener implements MListener {
     @Override
-    public RegistrationMethod registrationMethod() {
-        return RegistrationMethod.LOAD;
+    public RegistartionType registartionType () {
+        return RegistartionType.LOAD;
     }
 
     @EventHandler
